@@ -1,0 +1,14 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore node modules if they ever get added
+node_modules/
+
+# Ignore log files
+*.log
